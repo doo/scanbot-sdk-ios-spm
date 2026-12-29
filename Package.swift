@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ScanbotSDK",
-            url: "https://download.scanbot.io/sdk/ios/pre/xcframeworks/Beta1/scanbot-ios-sdk-xcframework-10.0.2.zip",
-            checksum: "aef2a4b0dc44d052c85a3b321e639b63c6970ad278aab6d19cb7df93e552068f"
+            url: "https://download.scanbot.io/sdk/ios/pre/xcframeworks/RC11/scanbot-ios-sdk-xcframework-11.0.0.zip",
+            checksum: "a3ef5d6dbc9096e060541db5e9afe571d7e62326a189a8c4b816751c57d7a4d3"
         ),
         .target(name: "AdditionalData",
                 dependencies: ["ScanbotSDK"],
